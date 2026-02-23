@@ -10,20 +10,45 @@
 
 # Use Case Scenario for a Critical Use Case
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-a18a33f3-7fff-8e8c-f191-0e3bb00e0322"><div dir="ltr" style="margin-left:-1.5pt;" align="left">
-Title: | Create Task
--- | --
-Description: | This use case allows users to add tasks in the application and store them in the database to keep track of every task
-Primary Actor: | User
-Stakeholders | Users: create and store tasksSystem: validate and persist task dataDatabase: store task data
-Preconditions: | User is logged in the systemUser has permission to create tasks
-Postconditions | The task is stored in the database if the operation has succeededThe system displays an error message if it fails
-Inputs: | TitleDescription (Optional)
-Outputs | success/error message
-Main Success Scenario: | Success:User selects ‘Create Tasks’ OptionSystem asks for title and description, if wantedUser enters title and descriptionUser submits informationSystem validates input dataThe system creates a Task objectSystem adds Task to TaskDBDatabase confirms stored dataThe system displays a confirmation message to the userFailure:User enters title and descriptionUser submits informationSystem validates input dataIf title is empty or invalid → reject request.If validation fails → skip database operationOR system attempts database write operation and encounters:Connection failure/Constraint failure/Write errorSystem logs the errorThe system displays a failure message to the user
+## Create Task Use Case
 
-</div></b><!--EndFragment-->
-</body>
-</html>
+| Field | Description |
+|-------|------------|
+| **Title** | Create Task |
+| **Description** | This use case allows users to add tasks in the application and store them in the database to keep track of every task. |
+| **Primary Actor** | User |
+| **Stakeholders** | **Users:** Create and store tasks<br>**System:** Validate and persist task data<br>**Database:** Store task data |
+| **Preconditions** | - User is logged into the system<br>- User has permission to create tasks |
+| **Postconditions** | - The task is stored in the database if the operation succeeds<br>- The system displays an error message if it fails |
+| **Inputs** | - Title<br>- Description (Optional) |
+| **Outputs** | Success or error message |
+
+---
+
+### Main Success Scenario
+
+1. User selects **Create Task** option.  
+2. System asks for title and optional description.  
+3. User enters title and description.  
+4. User submits information.  
+5. System validates input data.  
+6. System creates a Task object.  
+7. System adds Task to TaskDB.  
+8. Database confirms stored data.  
+9. System displays a confirmation message to the user.
+
+---
+
+### Failure Scenario
+
+1. User enters title and description.  
+2. User submits information.  
+3. System validates input data.  
+4. If title is empty or invalid → reject request.  
+5. If validation fails → skip database operation.  
+6. OR system attempts database write operation and encounters:
+   - Connection failure  
+   - Constraint failure  
+   - Write error  
+7. System logs the error.  
+8. System displays a failure message to the user.
