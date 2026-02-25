@@ -6,7 +6,7 @@
 
 <img width="901" height="741" alt="updateTask" src="https://github.com/user-attachments/assets/8a8fd98d-ce11-4631-8af8-90e17d84007c" />
 
-<img width="761" height="451" alt="creatTask" src="https://github.com/user-attachments/assets/ae62576e-f33b-4070-83c0-6e7611b12547" />
+<img width="518" height="562" alt="viewTask" src="https://github.com/user-attachments/assets/fd7a8fef-fd1d-43a0-9c3e-7772cc6dbb5c" />
 
 # Use Case Scenario for a Critical Use Case
 
