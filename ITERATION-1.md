@@ -2,7 +2,7 @@
 
 # Sequence Diagrams for each Critical Use Case
 
-<img width="761" height="451" alt="createTask" src="https://github.com/user-attachments/assets/37ab7485-215d-4aba-aec4-74955b055396" />
+<img width="761" height="451" alt="createTask" src="https://github.com/user-attachments/assets/f4e369a6-2647-42fd-8d20-d4df08f18d1a" />
 
 <img width="901" height="741" alt="updateTask" src="https://github.com/user-attachments/assets/8a8fd98d-ce11-4631-8af8-90e17d84007c" />
 
