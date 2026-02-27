@@ -1,4 +1,8 @@
+# Domain Model Diagram for the system
+<img width="776" height="784" alt="image" src="https://github.com/user-attachments/assets/8d080161-968f-43ac-b400-4a2d70a64438" />
 
+# Use Case Diagram for the system
+<img width="836" height="781" alt="image" src="https://github.com/user-attachments/assets/60315ca0-9a78-4f71-9a10-96ea14f3e5f2" />
 
 # Sequence Diagrams for each Critical Use Case
 
