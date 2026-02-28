@@ -56,3 +56,7 @@
    - Write error  
 7. System logs the error.  
 8. System displays a failure message to the user.
+
+# Operation Contracts
+
+[SOEN 342 Operation Contracts.pdf](https://github.com/user-attachments/files/25619026/SOEN.342.Operation.Contracts.pdf)
