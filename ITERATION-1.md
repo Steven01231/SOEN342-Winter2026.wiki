@@ -59,4 +59,7 @@
 
 # Operation Contracts
 
-[SOEN 342 Operation Contracts.pdf](https://github.com/user-attachments/files/25619026/SOEN.342.Operation.Contracts.pdf)
+<img width="551" height="786" alt="image" src="https://github.com/user-attachments/assets/267aecd1-87ef-4895-9349-a1de3b99c310" />
+
+<img width="539" height="740" alt="image" src="https://github.com/user-attachments/assets/cf460e69-8c59-4cca-92df-dd2d4e49f8f8" />
+
