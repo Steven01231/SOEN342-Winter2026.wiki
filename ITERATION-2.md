@@ -20,3 +20,6 @@
 
 ## *New* Search Task
 
+<img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/2790f3a3-8506-473c-ad49-e87f0023e144" />
+
+
