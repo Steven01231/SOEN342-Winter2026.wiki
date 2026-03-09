@@ -3,3 +3,14 @@
 
 # Updated Domain Model
 <img width="775" height="728" alt="Screenshot 2026-03-06 at 5 00 41 PM" src="https://github.com/user-attachments/assets/c655d393-aa85-4637-97fc-4f8b0787f67e" />
+
+# System Sequence Diagrams
+
+## Create Task
+
+<img width="1344" height="798" alt="CreateTaskUpdated" src="https://github.com/user-attachments/assets/4d75ddd7-f4ca-4d34-b7ba-b28d78e258db" />
+
+## Updated Task
+
+## View Task
+
