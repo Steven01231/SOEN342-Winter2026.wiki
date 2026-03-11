@@ -24,5 +24,5 @@
 
 # Partial Design Class Diagram
 
-<img width="2587" height="3200" alt="Class Diagram 342 Iteration 2" src="https://github.com/user-attachments/assets/4edb25d8-0fd8-4d74-8fdc-8f6f47ff39c4" />
+<img width="981" height="848" alt="Class Diagram 342 Iteration 2" src="https://github.com/user-attachments/assets/4edb25d8-0fd8-4d74-8fdc-8f6f47ff39c4" />
 
