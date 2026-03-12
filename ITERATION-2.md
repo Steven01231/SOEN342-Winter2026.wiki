@@ -30,11 +30,11 @@
 
 ## UC1 : Create Task
 
-<img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/dd125e83-d8ff-4477-b1c5-cef997d28168" />
+<img width="600" height="848" alt="image" src="https://github.com/user-attachments/assets/dd125e83-d8ff-4477-b1c5-cef997d28168" />
 
 ## UC1 (Alt) : Set Recurrence
 
-<img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/0b5dedac-4359-4520-9f46-ba9a8dd6d85f" />
+<img width="600" height="848" alt="image" src="https://github.com/user-attachments/assets/0b5dedac-4359-4520-9f46-ba9a8dd6d85f" />
 
 ## UC2 : Update Task
 
