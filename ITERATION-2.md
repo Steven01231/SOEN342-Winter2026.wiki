@@ -49,7 +49,18 @@
 <img width="829" height="600" alt="image" src="https://github.com/user-attachments/assets/7cdddc94-1f86-465a-839e-6a0df354aa94" />
 
 ## UC3 (Alt) : View Activity History
+
+<img width="641" height="401" alt="image" src="https://github.com/user-attachments/assets/a457e215-f566-4f1c-a4a7-126d9881e36e" />
+
 ## UC4 : Search Task
+
+<img width="829" height="564" alt="image" src="https://github.com/user-attachments/assets/200e9101-4991-4da8-b297-4e76efafc1d9" />
+
 ## UC4 (Alt) : Export to CSV
+
+<img width="829" height="540" alt="image" src="https://github.com/user-attachments/assets/5a525eab-e145-4851-afcb-9db6def86f4c" />
+
 ## UC5 : Import from CSV
+
+<img width="829" height="617" alt="image" src="https://github.com/user-attachments/assets/10f83182-c5f9-4aa1-86a6-1010798bd39e" />
 
