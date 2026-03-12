@@ -24,8 +24,7 @@
 
 # Partial Design Class Diagram
 
-<img width="981" height="1000" alt="Screenshot 2026-03-12 at 11 25 07 AM" src="https://github.com/user-attachments/assets/36a29447-d627-49d9-abaa-3b233fc2aeca" />
-
+<img width="660" height="842" alt="Screenshot 2026-03-12 at 11 25 07 AM" src="https://github.com/user-attachments/assets/c264243f-c6fb-4300-bed6-853dae5e7575" />
 
 
 # Interaction Diagrams (Sequence)
