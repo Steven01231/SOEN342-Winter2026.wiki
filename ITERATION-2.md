@@ -25,6 +25,9 @@
 # Partial Design Class Diagram
 
 <img width="981" height="848" alt="Class Diagram 342 Iteration 2" src="https://github.com/user-attachments/assets/4edb25d8-0fd8-4d74-8fdc-8f6f47ff39c4" />
+<img width="660" height="842" alt="Screenshot 2026-03-12 at 11 25 07 AM" src="https://github.com/user-attachments/assets/36a29447-d627-49d9-abaa-3b233fc2aeca" />
+
+
 
 # Interaction Diagrams (Sequence)
 
