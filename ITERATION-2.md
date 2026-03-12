@@ -34,11 +34,9 @@
 
 ## UC1 (Alt) : Set Recurrence
 
-<img width="600" height="848" alt="image" src="https://github.com/user-attachments/assets/0b5dedac-4359-4520-9f46-ba9a8dd6d85f" />
 
 ## UC2 : Update Task
 
-<img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/183a0c17-3828-48e3-8f45-c51562aa8b22" />
 
 ## UC2 (Alt) : Assign Collaborator
 
