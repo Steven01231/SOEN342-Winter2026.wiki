@@ -29,8 +29,8 @@
 # Interaction Diagrams (Sequence)
 
 ## UC1 : Create Task
+<img width="824" height="651" alt="image" src="https://github.com/user-attachments/assets/3fb4cefb-531d-4ccd-a098-330758bf6f40" />
 
-<img width="600" height="848" alt="image" src="https://github.com/user-attachments/assets/dd125e83-d8ff-4477-b1c5-cef997d28168" />
 
 ## UC1 (Alt) : Set Recurrence
 
