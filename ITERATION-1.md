@@ -4,7 +4,7 @@
 # Use Case Diagram for the system
 <img width="836" height="781" alt="image" src="https://github.com/user-attachments/assets/60315ca0-9a78-4f71-9a10-96ea14f3e5f2" />
 
-# Sequence Diagrams for each Critical Use Case
+# System Sequence Diagrams for each Critical Use Case
 
 <img width="761" height="451" alt="createTask" src="https://github.com/user-attachments/assets/f4e369a6-2647-42fd-8d20-d4df08f18d1a" />
 
