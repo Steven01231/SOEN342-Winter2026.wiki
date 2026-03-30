@@ -22,6 +22,7 @@
 <img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/2790f3a3-8506-473c-ad49-e87f0023e144" />
 
 # Partial Design Class Diagram
+Link: https://drive.google.com/file/d/1qnKKn8b4D1DBlHc9r590SrjtvG8Ou831/view?usp=sharing
 <img width="615" height="825" alt="image" src="https://github.com/user-attachments/assets/3a5f1dd4-0db5-4b87-8f28-380d9c1add24" />
 
 # Interaction Diagrams (Sequence)
