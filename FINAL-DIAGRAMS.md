@@ -1,1 +1,64 @@
-%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20edge%3D%221%22%20parent%3D%221%22%20style%3D%22endArrow%3Dopen%3BendFill%3D1%3BendSize%3D12%3Bhtml%3D1%3Brounded%3D0%3BentryX%3D0%3BentryY%3D0.5%3BentryDx%3D0%3BentryDy%3D0%3B%22%20value%3D%22%26lt%3Bspan%20style%3D%26quot%3Bcolor%3A%20rgba(0%2C%200%2C%200%2C%200)%3B%20font-family%3A%20monospace%3B%20font-size%3A%200px%3B%20text-align%3A%20start%3B%20background-color%3A%20rgb(236%2C%20236%2C%20236)%3B%26quot%3B%26gt%3B%253CmxGraphModel%253E%253Croot%253E%253CmxCell%2520id%253D%25220%2522%252F%253E%253CmxCell%2520id%253D%25221%2522%2520parent%253D%25220%2522%252F%253E%253CmxCell%2520id%253D%25222%2522%2520edge%253D%25221%2522%2520parent%253D%25221%2522%2520style%253D%2522endArrow%253Dopen%253BendSize%253D12%253Bdashed%253D1%253Bhtml%253D1%253Brounded%253D0%253BentryX%253D0%253BentryY%253D0.713%253BentryDx%253D0%253BentryDy%253D0%253BexitX%253D1%253BexitY%253D0%253BexitDx%253D0%253BexitDy%253D0%253BentryPerimeter%253D0%253B%2522%2520value%253D%2522%2526amp%253Blt%253B%2526amp%253Blt%253Bextend%2526amp%253Bgt%253B%2526amp%253Bgt%253B%2522%253E%253CmxGeometry%2520relative%253D%25221%2522%2520width%253D%2522160%2522%2520x%253D%25220.0067%2522%2520as%253D%2522geometry%2522%253E%253CmxPoint%2520as%253D%2522offset%2522%252F%253E%253CmxPoint%2520x%253D%2522374%2522%2520y%253D%2522126%2522%2520as%253D%2522sourcePoint%2522%252F%253E%253CmxPoint%2520x%253D%2522510%2522%2520y%253D%252289%2522%2520as%253D%2522targetPoint%2522%252F%253E%253C%252FmxGeometry%253E%253C%252FmxCell%253E%253C%252Froot%253E%253C%252FmxGraphModel%253E%26lt%3B%2Fspan%26gt%3B%20%22%3E%3CmxGeometry%20relative%3D%221%22%20width%3D%22160%22%20as%3D%22geometry%22%3E%3CmxPoint%20x%3D%2280%22%20y%3D%22270%22%20as%3D%22sourcePoint%22%2F%3E%3CmxPoint%20x%3D%22255%22%20y%3D%22580%22%20as%3D%22targetPoint%22%2F%3E%3C%2FmxGeometry%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
+# Final Use Case Diagram
+<img width="606" height="648" alt="Screenshot 2026-03-30 at 12 01 06 PM" src="https://github.com/user-attachments/assets/37cbee23-1722-4571-9669-0cca4c7b51fe" />
+
+# Final Domain Model
+<img width="775" height="728" alt="Screenshot 2026-03-06 at 5 00 41 PM" src="https://github.com/user-attachments/assets/c655d393-aa85-4637-97fc-4f8b0787f67e" />
+
+# Final System Sequence Diagrams
+
+## Create Task
+
+<img width="1344" height="798" alt="CreateTaskUpdated" src="https://github.com/user-attachments/assets/4d75ddd7-f4ca-4d34-b7ba-b28d78e258db" />
+
+## Updated Task
+
+<img width="1136" height="937" alt="Update Task" src="https://github.com/user-attachments/assets/006154ba-db9c-44cb-a4eb-5a3e0deab42e" />
+
+## View Task
+<img width="518" height="562" alt="viewTask" src="https://github.com/user-attachments/assets/fd7a8fef-fd1d-43a0-9c3e-7772cc6dbb5c" />
+
+## *New* Search Task
+
+<img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/2790f3a3-8506-473c-ad49-e87f0023e144" />
+
+# Partial Design Class Diagram
+<img width="615" height="825" alt="image" src="https://github.com/user-attachments/assets/3a5f1dd4-0db5-4b87-8f28-380d9c1add24" />
+
+# Interaction Diagrams (Sequence)
+
+## UC1 : Create Task
+<img width="824" height="651" alt="image" src="https://github.com/user-attachments/assets/3fb4cefb-531d-4ccd-a098-330758bf6f40" />
+
+
+## UC1 (Alt) : Set Recurrence
+
+<img width="612" height="413" alt="image" src="https://github.com/user-attachments/assets/063e9ccb-984b-47d4-83a1-db2749707baf" />
+
+## UC2 : Update Task
+
+<img width="829" height="523" alt="image" src="https://github.com/user-attachments/assets/628d2e1f-9090-4fac-b196-a23eaea30638" />
+
+## UC2 (Alt) : Assign Collaborator
+
+<img width="647" height="517" alt="image" src="https://github.com/user-attachments/assets/8cecb1d5-6088-4184-af69-5a9fb3e41e95" />
+
+## UC3 : View Task
+
+<img width="829" height="600" alt="image" src="https://github.com/user-attachments/assets/7cdddc94-1f86-465a-839e-6a0df354aa94" />
+
+## UC3 (Alt) : View Activity History
+
+<img width="641" height="401" alt="image" src="https://github.com/user-attachments/assets/a457e215-f566-4f1c-a4a7-126d9881e36e" />
+
+## UC4 : Search Task
+
+<img width="829" height="564" alt="image" src="https://github.com/user-attachments/assets/200e9101-4991-4da8-b297-4e76efafc1d9" />
+
+## UC4 (Alt) : Export to CSV
+
+<img width="829" height="540" alt="image" src="https://github.com/user-attachments/assets/5a525eab-e145-4851-afcb-9db6def86f4c" />
+
+## UC5 : Import from CSV
+
+<img width="829" height="617" alt="image" src="https://github.com/user-attachments/assets/10f83182-c5f9-4aa1-86a6-1010798bd39e" />
+
