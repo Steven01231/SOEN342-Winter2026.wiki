@@ -67,16 +67,12 @@ Link: https://drive.google.com/file/d/1Fm_wP6EROJpwXQ8ob8jg8vmz04kOLcUK/view?usp
 
 ## Constraint 1 — A task cannot have more than 20 sub-tasks
  
-**Context:** `Task`
- 
 ```ocl
 context Task
 inv: self.subtasks->size() <= 20
 ```
 
 ## Constraint 2 — The number of open tasks without a due date should not exceed 50
- 
-**Context:** `TasksCatalog`
  
 ```ocl
 context TasksCatalog
@@ -86,16 +82,12 @@ inv: self.tasks
 ```
 ## Constraint 3 — The limit for open tasks for each collaborator category is a positive integer
  
-**Context:** `Collaborator`
- 
 ```ocl
 context Collaborator
 inv: self.taskLimit > 0
 ```
 
 ## Constraint 4 — No collaborator must be overloaded
- 
-**Context:** `Collaborator`
  
 ```ocl
 context Collaborator
