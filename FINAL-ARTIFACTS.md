@@ -63,3 +63,43 @@ Link: https://drive.google.com/file/d/1Fm_wP6EROJpwXQ8ob8jg8vmz04kOLcUK/view?usp
 
 <img width="829" height="617" alt="image" src="https://github.com/user-attachments/assets/10f83182-c5f9-4aa1-86a6-1010798bd39e" />
 
+# Other Constraints (Object Constraint Language)
+
+## Constraint 1 — A task cannot have more than 20 sub-tasks
+ 
+**Context:** `Task`
+ 
+```ocl
+context Task
+inv: self.subtasks->size() <= 20
+```
+
+## Constraint 2 — The number of open tasks without a due date should not exceed 50
+ 
+**Context:** `TasksCatalog`
+ 
+```ocl
+context TasksCatalog
+inv: self.tasks
+               ->select(t: Task | t.status = TaskStatus::OPEN (to_do/in_progress) and t.dueDate.oclIsUndefined())
+               ->size() <= 50
+```
+## Constraint 3 — The limit for open tasks for each collaborator category is a positive integer
+ 
+**Context:** `Collaborator`
+ 
+```ocl
+context Collaborator
+inv: self.taskLimit > 0
+```
+
+## Constraint 4 — No collaborator must be overloaded
+ 
+**Context:** `Collaborator`
+ 
+```ocl
+context Collaborator
+inv: self.tasks
+                ->select(s : Subtask | s.status = TaskStatus::OPEN (to_do/in_progress))
+                ->size() <= self.taskLimit
+```
