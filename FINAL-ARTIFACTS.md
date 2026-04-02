@@ -21,7 +21,7 @@
 
 <img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/2790f3a3-8506-473c-ad49-e87f0023e144" />
 
-## *NEW* Export Task
+## *NEW* Export Task to iCal
 
 <img width="772" height="602" alt="ExportTask (1)" src="https://github.com/user-attachments/assets/da51c846-89e4-4907-9527-54409bec4155" />
 
