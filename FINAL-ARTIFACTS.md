@@ -17,9 +17,14 @@
 ## View Task
 <img width="518" height="562" alt="viewTask" src="https://github.com/user-attachments/assets/fd7a8fef-fd1d-43a0-9c3e-7772cc6dbb5c" />
 
-## *New* Search Task
+## Search Task
 
 <img width="981" height="848" alt="image" src="https://github.com/user-attachments/assets/2790f3a3-8506-473c-ad49-e87f0023e144" />
+
+## *NEW* Export Task
+
+<img width="772" height="602" alt="ExportTask" src="https://github.com/user-attachments/assets/dbeca8d3-0bbf-49fa-a4f0-c2fe2fcbc20e" />
+
 
 # Partial Design Class Diagram
 Link: https://drive.google.com/file/d/1Fm_wP6EROJpwXQ8ob8jg8vmz04kOLcUK/view?usp=sharing
