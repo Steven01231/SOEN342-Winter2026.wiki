@@ -23,7 +23,8 @@
 
 ## *NEW* Export Task to iCal
 
-<img width="772" height="602" alt="ExportTask (1)" src="https://github.com/user-attachments/assets/da51c846-89e4-4907-9527-54409bec4155" />
+<img width="796" height="702" alt="ExportTaskFinal" src="https://github.com/user-attachments/assets/1d83aebc-6464-43b1-8217-b3d2dfaea38f" />
+
 
 
 # Partial Design Class Diagram
