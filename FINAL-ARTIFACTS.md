@@ -23,7 +23,7 @@
 
 ## *NEW* Export Task
 
-<img width="772" height="602" alt="ExportTask" src="https://github.com/user-attachments/assets/dbeca8d3-0bbf-49fa-a4f0-c2fe2fcbc20e" />
+<img width="772" height="602" alt="ExportTask (1)" src="https://github.com/user-attachments/assets/da51c846-89e4-4907-9527-54409bec4155" />
 
 
 # Partial Design Class Diagram
