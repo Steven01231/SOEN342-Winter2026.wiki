@@ -82,8 +82,10 @@ inv: self.subtasks->size() <= 20
 ```ocl
 context TasksCatalog
 inv: self.tasks
-               ->select(t: Task | t.status = TaskStatus::OPEN (to_do/in_progress) and t.dueDate.oclIsUndefined())
-               ->size() <= 50
+    ->select(t : Task |
+        (t.status = TaskStatus::TODO or t.status = TaskStatus::IN_PROGRESS)
+        and t.dueDate.oclIsUndefined())
+    ->size() <= 50
 ```
 ## Constraint 3 — The limit for open tasks for each collaborator category is a positive integer
  
@@ -97,6 +99,7 @@ inv: self.taskLimit > 0
 ```ocl
 context Collaborator
 inv: self.tasks
-                ->select(s : Subtask | s.status = TaskStatus::OPEN (to_do/in_progress))
-                ->size() <= self.taskLimit
+    ->select(t : Task |
+        t.status = TaskStatus::TODO or t.status = TaskStatus::IN_PROGRESS)
+    ->size() <= self.taskLimit
 ```
