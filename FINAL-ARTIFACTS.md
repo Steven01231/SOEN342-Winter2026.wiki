@@ -28,7 +28,275 @@
 
 
 # Complete Class Diagram
-Link to our class diagram: https://drive.google.com/file/d/1Y7ahuDfBc9blL20ca5dFhkbSg09_5g_i/view?usp=sharing
+```mermaid
+classDiagram
+    direction TB
+
+    class TaskStatus {
+        <<enumeration>>
+        OPEN
+        COMPLETED
+        REOPENED
+        CANCELLED
+    }
+
+    class PriorityLevel {
+        <<enumeration>>
+        LOW
+        MEDIUM
+        HIGH
+    }
+
+    class Category {
+        <<enumeration>>
+        JUNIOR
+        INTERMEDIATE
+        SENIOR
+    }
+
+    class PatternType {
+        <<enumeration>>
+        DAILY
+        WEEKLY
+        MONTHLY
+        CUSTOM
+    }
+
+    class TaskSearchUI {
+        +submitCreateTask(data: TaskDTO) void
+        +submitUpdate(taskId, data: TaskDTO) void
+        +viewTask(taskId) void
+        +submitSearch(criteria) void
+        +requestCSVExport() void
+        +requestICalExport() void
+        +displaySuccess() void
+        +displayTask(taskData) void
+        +displayResults(tasks: List~Task~) void
+        +promptDownload(file: File) void
+    }
+
+    class CSVImportUI {
+        +submitImport(file: File) void
+        +displayReport(result: ImportResult) void
+    }
+
+    class CollaboratorMenuUI {
+        +requestOverloadedCollaborators() void
+        +displayCollaborators(collaborators: List~Collaborator~) void
+    }
+
+    class TaskController {
+        -tasksCatalog: TasksCatalog
+        -projectsCatalog: ProjectsCatalog
+        -collaboratorsCatalog: CollaboratorsCatalog
+        -iCalService: ICalExportService
+        +createTask(data: TaskDTO) Task
+        +updateTask(id, data: TaskDTO) Task
+        +searchTasks(filter: TaskSearchFilter) List~Task~
+        +viewTask(id) Task
+        +exportToICal(filter: TaskSearchFilter) File
+        +getOverloadedCollaborators() List~Collaborator~
+    }
+
+    class CSVController {
+        -tasksCatalog: TasksCatalog
+        -projectsCatalog: ProjectsCatalog
+        -tagsCatalog: TagsCatalog
+        -collaboratorsCatalog: CollaboratorsCatalog
+        +importFromCSV(file: File) ImportResult
+        +exportToCSV() File
+    }
+
+    class Task {
+        -title: String
+        -description: String
+        -creationDate: Date
+        -dueDate: Date
+        -priorityLevel: PriorityLevel
+        -status: TaskStatus
+        +getTitle() String
+        +getDescription() String
+        +getDueDate() Date
+        +getStatus() TaskStatus
+        +setStatus(s: TaskStatus) void
+        +addSubtask(s: Subtask) void
+        +getSubtasks() List~Subtask~
+        +addTag(t: Tag) void
+        +setRecurrence(r: RecurrencePattern) void
+        +toCSVRow() String[]
+        +hasDueDate() boolean
+    }
+
+    class Project {
+        -name: String
+        -description: String
+        +getName() String
+        +addTask(t: Task) void
+        +addCollaborator(c: Collaborator) void
+        +getTasks() List~Task~
+        +getCollaborators() List~Collaborator~
+    }
+
+    class Collaborator {
+        -name: String
+        -category: Category
+        -taskLimit: int
+        +getOpenTaskCount() int
+        +canAcceptTask() boolean
+        +isOverloaded() boolean
+        +getCategory() Category
+        +getTaskLimit() int
+    }
+
+    class Subtask {
+        -title: String
+        -status: TaskStatus
+        +complete() void
+        +reopen() void
+        +getStatus() TaskStatus
+        +getTitle() String
+    }
+
+    class RecurrencePattern {
+        -patternType: PatternType
+        -customInterval: int
+        -startDate: Date
+        -endDate: Date
+        -selectedDays: List~DayOfWeek~
+        +generateOccurrences() List~Date~
+        +getNextOccurrence() Date
+    }
+
+    class Tag {
+        -keyword: String
+        +getKeyword() String
+    }
+
+    class Record {
+        -timestamp: Date
+        -description: String
+    }
+
+    class TasksCatalog {
+        -tasks: List~Task~
+        +addTask(t: Task) void
+        +removeTask(t: Task) void
+        +findById(id) Task
+        +findByTitle(title: String) List~Task~
+        +findByStatus(status: TaskStatus) List~Task~
+        +findByDateRange(from: Date, to: Date) List~Task~
+        +search(filter: TaskSearchFilter) List~Task~
+        +getOpenTasksWithoutDueDateCount() int
+    }
+
+    class ProjectsCatalog {
+        -projects: List~Project~
+        +addProject(p: Project) void
+        +findByName(name: String) Project
+        +getOrCreate(name: String) Project
+        +getAllProjects() List~Project~
+    }
+
+    class TagsCatalog {
+        -tags: List~Tag~
+        +getOrCreate(keyword: String) Tag
+        +getAllTags() List~Tag~
+    }
+
+    class CollaboratorsCatalog {
+        -collaborators: List~Collaborator~
+        +addCollaborator(c: Collaborator) void
+        +getOverloaded() List~Collaborator~
+        +getAllCollaborators() List~Collaborator~
+    }
+
+    class RecordsCatalog {
+        -records: List~Record~
+        +add(r: Record) void
+        +getRecordsByTask(taskId) List~Record~
+    }
+
+    class TaskSearchFilter {
+        -titleMatch: String
+        -startDate: Date
+        -endDate: Date
+        -dayOfWeek: DayOfWeek
+        -status: TaskStatus
+        -projectName: String
+        -collaborator: String
+        +matches(t: Task) boolean
+        +isEmpty() boolean
+    }
+
+    class CSVParser {
+        +parse(file: File) List~TaskDTO~
+        +validateRow(row: String[]) boolean
+    }
+
+    class CSVExporter {
+        +export(tasks: List~Task~) File
+        +buildRow(t: Task) String[]
+    }
+
+    class ICalExportService {
+        -gateway: ICalExportGateway
+        +generateICalFile(tasks: List~Task~) File
+    }
+
+    class ICalExportGateway {
+        <<interface>>
+        +exportToICal(tasks: List~Task~) File
+    }
+
+    class ICal4jAdapter {
+        -calendarData: Object
+        +exportToICal(tasks: List~Task~) File
+        -formatSubtaskSummary(t: Task) String
+    }
+
+    %% Relationships and Patterns
+    ICalExportGateway <|.. ICal4jAdapter
+    ICalExportService o--> ICalExportGateway : uses
+
+    TaskSearchUI ..> TaskController : uses
+    CSVImportUI ..> CSVController : uses
+    CollaboratorMenuUI ..> TaskController : uses
+
+    TaskController ..> TasksCatalog : uses
+    TaskController ..> ProjectsCatalog : uses
+    TaskController ..> CollaboratorsCatalog : uses
+    TaskController ..> RecordsCatalog : uses
+    TaskController ..> ICalExportService : uses
+
+    CSVController ..> TasksCatalog : uses
+    CSVController ..> ProjectsCatalog : uses
+    CSVController ..> TagsCatalog : uses
+    CSVController ..> CollaboratorsCatalog : uses
+
+    CSVController ..> CSVParser : delegates
+    CSVController ..> CSVExporter : delegates
+    TaskController ..> TaskSearchFilter : creates
+
+    Project "1" *-- "0..*" Task : contains
+    Project "1" *-- "0..*" Collaborator : has
+    Task "1" *-- "0..20" Subtask : contains
+    Task "1" *-- "1..*" Record : logs
+    Task "1" o-- "0..1" RecurrencePattern : has
+
+    Task "0..*" -- "0..*" Tag : tagged with
+    Task "0..*" -- "0..1" Collaborator : assigned to
+
+    TasksCatalog "1" *-- "0..*" Task
+    ProjectsCatalog "1" *-- "0..*" Project
+    TagsCatalog "1" *-- "0..*" Tag
+    RecordsCatalog "1" *-- "0..*" Record
+    CollaboratorsCatalog "1" *-- "0..*" Collaborator
+
+    Task ..> TaskStatus : uses
+    Task ..> PriorityLevel : uses
+    Collaborator ..> Category : uses
+    RecurrencePattern ..> PatternType : uses
+```
 
 # Interaction Diagrams (Sequence)
 
