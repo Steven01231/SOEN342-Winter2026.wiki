@@ -27,8 +27,8 @@
 
 
 
-# Partial Design Class Diagram
-![Iteration 2 class diagram 342](https://github.com/user-attachments/assets/b07d180a-f1f1-4410-aa6a-9dd6df65e548)
+# Complete Class Diagram
+Link to our class diagram: https://drive.google.com/file/d/1Y7ahuDfBc9blL20ca5dFhkbSg09_5g_i/view?usp=sharing
 
 # Interaction Diagrams (Sequence)
 
