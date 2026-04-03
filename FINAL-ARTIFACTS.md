@@ -30,12 +30,6 @@
 # Partial Design Class Diagram
 ![Iteration 2 class diagram 342](https://github.com/user-attachments/assets/b07d180a-f1f1-4410-aa6a-9dd6df65e548)
 
-
-[embed-3.html](https://github.com/user-attachments/files/26451520/embed-3.html)
-
-Link: https://drive.google.com/file/d/1Fm_wP6EROJpwXQ8ob8jg8vmz04kOLcUK/view?usp=sharing
-<img width="615" height="825" alt="image" src="https://github.com/user-attachments/assets/3a5f1dd4-0db5-4b87-8f28-380d9c1add24" />
-
 # Interaction Diagrams (Sequence)
 
 ## UC1 : Create Task
