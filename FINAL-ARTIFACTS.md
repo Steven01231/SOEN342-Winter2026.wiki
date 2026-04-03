@@ -28,6 +28,7 @@
 
 
 # Partial Design Class Diagram
+![Iteration 2 class diagram 342](https://github.com/user-attachments/assets/b07d180a-f1f1-4410-aa6a-9dd6df65e548)
 
 
 [embed-3.html](https://github.com/user-attachments/files/26451520/embed-3.html)
