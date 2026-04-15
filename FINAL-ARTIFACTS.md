@@ -104,3 +104,7 @@ inv: self.tasks
         t.status = TaskStatus::TODO or t.status = TaskStatus::IN_PROGRESS)
     ->size() <= self.taskLimit
 ```
+
+# State Machine for Task
+
+<img width="671" height="499" alt="State Machine for Task" src="https://github.com/user-attachments/assets/2d71b69f-5dc5-49bb-a89e-824be4653c56" />
