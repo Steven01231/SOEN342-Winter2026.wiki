@@ -107,4 +107,5 @@ inv: self.tasks
 
 # State Machine for Task
 
-<img width="671" height="499" alt="State Machine for Task" src="https://github.com/user-attachments/assets/2d71b69f-5dc5-49bb-a89e-824be4653c56" />
+<img width="671" height="499" alt="state machine" src="https://github.com/user-attachments/assets/9740ec61-0719-4400-905b-421db7234635" />
+
